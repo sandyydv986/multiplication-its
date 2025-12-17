@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xml:base="http://www.example.org/multiplication"
+         xmlns="http://www.example.org/multiplication#">
+
+<owl:Ontology rdf:about="http://www.example.org/multiplication"/>
+
+<owl:ObjectProperty rdf:about="#hasFeedback"/>
+
+<owl:ObjectProperty rdf:about="#feedbackForAnswer"/>
+
+<owl:ObjectProperty rdf:about="#answerForProblem"/>
+
+<owl:ObjectProperty rdf:about="#problemInSession"/>
+
+<owl:DatatypeProperty rdf:about="#feedbackText"/>
+
+<owl:DatatypeProperty rdf:about="#hasValue"/>
+
+<owl:DatatypeProperty rdf:about="#hasDifficultyLevel"/>
+
+<owl:DatatypeProperty rdf:about="#operandA"/>
+
+<owl:DatatypeProperty rdf:about="#operandB"/>
+
+<owl:Class rdf:about="#Student"/>
+
+<owl:Class rdf:about="#Feedback"/>
+
+<owl:Class rdf:about="#Answer"/>
+
+<owl:Class rdf:about="#MultiplicationProblem"/>
+
+<owl:Class rdf:about="#Session"/>
+
+<owl:NamedIndividual rdf:about="#sandeep">
+  <rdf:type rdf:resource="#Student"/>
+  <hasFeedback rdf:resource="#CorrectFeedback"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#CorrectFeedback">
+  <rdf:type rdf:resource="#Feedback"/>
+  <feedbackForAnswer rdf:resource="#CorrectAnswer"/>
+  <feedbackText rdf:datatype="http://www.w3.org/2001/XMLSchema#string">
+      Well done! The answer is correct.
+    </feedbackText>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#CorrectAnswer">
+  <rdf:type rdf:resource="#Answer"/>
+  <answerForProblem rdf:resource="#EasyMultiplicationProblem"/>
+  <hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">78</hasValue>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#EasyMultiplicationProblem">
+  <rdf:type rdf:resource="#MultiplicationProblem"/>
+  <problemInSession rdf:resource="#Session1"/>
+  <hasDifficultyLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Easy</hasDifficultyLevel>
+  <operandB rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</operandB>
+  <operandA rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</operandA>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Session1">
+  <rdf:type rdf:resource="#Session"/>
+</owl:NamedIndividual>
+
+
+</rdf:RDF>

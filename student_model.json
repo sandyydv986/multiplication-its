@@ -1,0 +1,75 @@
+{
+  "total_attempts": 6,
+  "correct_attempts": 0,
+  "correct_streak": 0,
+  "best_streak": 0,
+  "mistakes_by_table": {
+    "7": 5,
+    "9": 1
+  },
+  "difficulty_override": "medium",
+  "auto_adapt": true,
+  "hints_used": 0,
+  "recent": [
+    {
+      "time": "17:27:53",
+      "a": 2,
+      "b": 7,
+      "user": 0,
+      "correct": 14,
+      "ok": false,
+      "diagnosis": "Timed out (no answer)",
+      "elapsed_s": 30.0
+    },
+    {
+      "time": "17:28:13",
+      "a": 2,
+      "b": 7,
+      "user": 6,
+      "correct": 14,
+      "ok": false,
+      "diagnosis": "Guess/unknown pattern: review repeated addition meaning.",
+      "elapsed_s": 24.33
+    },
+    {
+      "time": "17:29:11",
+      "a": 10,
+      "b": 9,
+      "user": 0,
+      "correct": 90,
+      "ok": false,
+      "diagnosis": "Timed out (no answer)",
+      "elapsed_s": 30.0
+    },
+    {
+      "time": "17:30:06",
+      "a": 3,
+      "b": 7,
+      "user": 6,
+      "correct": 21,
+      "ok": false,
+      "diagnosis": "Guess/unknown pattern: review repeated addition meaning.",
+      "elapsed_s": 6.21
+    },
+    {
+      "time": "17:30:24",
+      "a": 3,
+      "b": 7,
+      "user": 6,
+      "correct": 21,
+      "ok": false,
+      "diagnosis": "Guess/unknown pattern: review repeated addition meaning.",
+      "elapsed_s": 24.46
+    },
+    {
+      "time": "17:30:32",
+      "a": 8,
+      "b": 7,
+      "user": 78,
+      "correct": 56,
+      "ok": false,
+      "diagnosis": "Guess/unknown pattern: review repeated addition meaning.",
+      "elapsed_s": 4.98
+    }
+  ]
+}
